@@ -1,0 +1,56 @@
+TATTVAM WEBSITE
+
+1. Photos: put them in the "images" folder with these exact names. They appear automatically.
+  doctor-1.jpg, doctor-2.jpg (portrait, about 800 x 1000)
+  treatment-01.jpg  Vamana
+  treatment-02.jpg  Virechana
+  treatment-03.jpg  Basti
+  treatment-04.jpg  Nasya
+  treatment-05.jpg  Raktamokshana
+  treatment-06.jpg  Abhyanga
+  treatment-07.jpg  Udvartana
+  treatment-08.jpg  Pizhichil
+  treatment-09.jpg  Shashtika Pinda Sweda
+  treatment-10.jpg  Patra Pinda Sweda
+  treatment-11.jpg  Churna Pinda Sweda
+  treatment-12.jpg  Swedana
+  treatment-13.jpg  Pada Abhyanga
+  treatment-14.jpg  Kati Basti
+  treatment-15.jpg  Janu Basti
+  treatment-16.jpg  Greeva Basti
+  treatment-17.jpg  Lepa
+  treatment-18.jpg  Agnikarma
+  treatment-19.jpg  Marma Therapy
+  treatment-20.jpg  Shirodhara
+  treatment-21.jpg  Takradhara
+  treatment-22.jpg  Shiro Basti
+  treatment-23.jpg  Shiro Abhyanga
+  treatment-24.jpg  Netra Tarpana
+  treatment-25.jpg  Karna Purana
+  treatment-26.jpg  Kavala and Gandusha
+  treatment-27.jpg  Mukha Lepa
+  treatment-28.jpg  Kesha Care
+  treatment-29.jpg  Sutika Paricharya
+  treatment-30.jpg  Stree Wellness Consultation
+  treatment-31.jpg  Prakriti and Nadi Assessment
+  treatment-32.jpg  Pranic Healing
+  treatment-33.jpg  Yoga and Pranayama
+  treatment-34.jpg  Dhyana
+  treatment-35.jpg  Ahara Planning
+  treatment-36.jpg  Dinacharya Planning
+  (treatments about 800 x 600)
+
+2. Clinic details to fill in index.html: doctor names, qualifications and registration numbers;
+  phone, WhatsApp, address, opening hours. Put the WhatsApp number in WHATSAPP = "" near the end of the file.
+
+3. Remove the line "Draft list: the clinic will confirm..." once the treatment list is final.
+
+4. Replace YOUR-DOMAIN in robots.txt and sitemap.xml. In index.html add, inside <head>:
+  <link rel="canonical" href="https://YOUR-DOMAIN/">
+  and make the og:image address a full one: https://YOUR-DOMAIN/images/logo.png
+
+5. After uploading: add the site to Google Search Console and submit the sitemap. Create or claim the
+  Google Business Profile with the same name, address and phone as the website. Ask real patients for reviews.
+  Also add the site to Bing Webmaster Tools, which some AI assistants draw on.
+
+6. llms.txt repeats the treatments and answers in plain text for AI tools. If the treatment list changes, update it too.
