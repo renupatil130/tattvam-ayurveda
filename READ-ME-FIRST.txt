@@ -1,6 +1,7 @@
 TATTVAM WEBSITE
 
 1. Photos: put them in the "images" folder with these exact names. They appear automatically.
+  Until a treatment has a photo, its drawing from images/art is shown. The photo then covers the drawing.
   doctor-1.jpg  Dr. Vinushree M.K.S (already added)
   doctor-2.jpg  Dr. Akshay Kamble (portrait, about 800 x 1000)
   treatment-01.jpg  Vamana
@@ -56,8 +57,9 @@ TATTVAM WEBSITE
   treatment-51.jpg  Swarnaprashana
   (treatments about 800 x 450, subject in the middle)
 
-2. Clinic details: open site.js and fill in WhatsApp, phone, email, address and hours at the top.
-  They appear on the booking page. Blank ones stay hidden. The booking form needs the WhatsApp number to work.
+2. Clinic details: when opening hours are fixed, fill in "hours" at the top of site.js. Phone and email go there too.
+  The WhatsApp numbers for the booking form are also there. The WhatsApp numbers and address shown to visitors
+  are written in book.html, in the footer of every page, in the top of index.html, and in llms.txt.
   Doctors' details, including registration numbers, go in about.html.
 
 3. Pages: index (home), ayurveda, about, panchakarma, pranic-healing, conscious-living, treatments, services,

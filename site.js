@@ -1,17 +1,18 @@
 // CLINIC DETAILS: fill these in once and every page picks them up.
 // Anything left as "" stays hidden on the website.
 const CLINIC = {
-  whatsapp: "",   // country code first, digits only, for example 91XXXXXXXXXX
+  whatsapp: ["917411241630", "919743972299"],   // country code first, digits only; the first one is the main number
   phone: "",      // for example +91 XXXXX XXXXX
   email: "",
-  address: "",    // full street address
   hours: ""       // for example 10:00 am to 3:00 pm, 6:00 pm to 9:00 pm
 };
 
 const $ = id => document.getElementById(id);
 
-// Contact details on the booking page
-const links = { phone: v => "tel:" + v.replace(/[^+\d]/g, ""), email: v => "mailto:" + v, whatsapp: v => "https://wa.me/" + v };
+const showNumber = n => n.replace(/^91(\d{5})(\d{5})$/, "+91 $1 $2");
+
+// Phone, email and hours on the booking page
+const links = { phone: v => "tel:" + v.replace(/[^+\d]/g, ""), email: v => "mailto:" + v };
 document.querySelectorAll("[data-clinic]").forEach(row => {
   const key = row.dataset.clinic, value = CLINIC[key];
   if (!value) return;
@@ -19,7 +20,7 @@ document.querySelectorAll("[data-clinic]").forEach(row => {
   if (links[key]) {
     const a = document.createElement("a");
     a.href = links[key](value);
-    a.textContent = key === "whatsapp" ? "+" + value : value;
+    a.textContent = value;
     dd.replaceChildren(a);
   } else dd.textContent = value;
   row.hidden = false;
@@ -51,11 +52,15 @@ if (form) {
     ].filter(l => l[1].trim()).map(l => l.join(": "));
     const msg = "Namaste Tattvam, I would like an appointment.\n" + lines.join("\n");
     const out = $("out");
-    if (CLINIC.whatsapp) {
+    out.replaceChildren("Your message is ready. Open WhatsApp and press send:");
+    CLINIC.whatsapp.forEach((number, i) => {
       const a = document.createElement("a");
-      a.href = "https://wa.me/" + CLINIC.whatsapp + "?text=" + encodeURIComponent(msg);
-      a.textContent = "Open WhatsApp to send this request";
-      out.replaceChildren(a);
-    } else out.textContent = "Nothing has been sent yet: the clinic’s WhatsApp number still has to be added. Your message will read:\n\n" + msg;
+      a.className = i ? "more" : "btn";
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.href = "https://wa.me/" + number + "?text=" + encodeURIComponent(msg);
+      a.textContent = (i ? "Or send to " : "Send to ") + showNumber(number);
+      out.append(a);
+    });
   });
 }
