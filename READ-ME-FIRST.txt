@@ -7,38 +7,24 @@ TATTVAM WEBSITE
   doctor-2.jpg  Dr. Akshay Kamble (portrait, about 800 x 1000)
   treatment-01.jpg  Vamana
   treatment-02.jpg  Virechana
-  treatment-03.jpg  Basti
   treatment-04.jpg  Nasya
   treatment-05.jpg  Raktamokshana
   treatment-06.jpg  Abhyanga
   treatment-07.jpg  Udvartana
-  treatment-08.jpg  Pizhichil
   treatment-09.jpg  Shashtika Pinda Sweda
   treatment-10.jpg  Patra Pinda Sweda
-  treatment-11.jpg  Churna Pinda Sweda
   treatment-12.jpg  Swedana
-  treatment-13.jpg  Pada Abhyanga
   treatment-14.jpg  Kati Basti
   treatment-15.jpg  Janu Basti
   treatment-16.jpg  Greeva Basti
   treatment-17.jpg  Lepa
   treatment-18.jpg  Agnikarma
-  treatment-19.jpg  Marma Therapy
   treatment-20.jpg  Shirodhara
-  treatment-21.jpg  Takradhara
   treatment-22.jpg  Shiro Basti
-  treatment-23.jpg  Shiro Abhyanga
   treatment-24.jpg  Netra Tarpana
-  treatment-25.jpg  Karna Purana
-  treatment-26.jpg  Kavala and Gandusha
-  treatment-27.jpg  Mukha Lepa
-  treatment-28.jpg  Kesha Care
-  treatment-29.jpg  Sutika Paricharya
-  treatment-30.jpg  Stree Wellness Consultation
-  treatment-31.jpg  Prakriti and Nadi Assessment
+  treatment-31.jpg  Prakriti Assessment
   treatment-32.jpg  Pranic Healing
   treatment-33.jpg  Yoga and Pranayama
-  treatment-34.jpg  Dhyana
   treatment-35.jpg  Ahara Planning
   treatment-36.jpg  Dinacharya Planning
   treatment-37.jpg  Anuvasana Basti
