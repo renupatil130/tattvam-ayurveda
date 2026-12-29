@@ -1,7 +1,8 @@
 TATTVAM WEBSITE
 
 1. Photos: put them in the "images" folder with these exact names. They appear automatically.
-  doctor-1.jpg, doctor-2.jpg (portrait, about 800 x 1000)
+  doctor-1.jpg  Dr. Vinushree M.K.S (already added)
+  doctor-2.jpg  Dr. Akshay Kamble (portrait, about 800 x 1000)
   treatment-01.jpg  Vamana
   treatment-02.jpg  Virechana
   treatment-03.jpg  Basti
@@ -38,19 +39,38 @@ TATTVAM WEBSITE
   treatment-34.jpg  Dhyana
   treatment-35.jpg  Ahara Planning
   treatment-36.jpg  Dinacharya Planning
-  (treatments about 800 x 600)
+  treatment-37.jpg  Anuvasana Basti
+  treatment-38.jpg  Niruha Basti
+  treatment-39.jpg  Sadyo Vamana
+  treatment-40.jpg  Sadyo Virechana
+  treatment-41.jpg  Abhyanga with Bashpa Sweda
+  treatment-42.jpg  Valuka Sweda
+  treatment-43.jpg  Sarvanga Parisheka
+  treatment-44.jpg  Taila Dhara and Dhanyamla Dhara
+  treatment-45.jpg  Prushta Basti
+  treatment-46.jpg  Upanaha Sweda
+  treatment-47.jpg  Sthanika Abhyanga with Nadi Sweda
+  treatment-48.jpg  Pichu
+  treatment-49.jpg  Viddhakarma
+  treatment-50.jpg  Talam
+  treatment-51.jpg  Swarnaprashana
+  (treatments about 800 x 450, subject in the middle)
 
-2. Clinic details to fill in index.html: doctor names, qualifications and registration numbers;
-  phone, WhatsApp, address, opening hours. Put the WhatsApp number in WHATSAPP = "" near the end of the file.
+2. Clinic details: open site.js and fill in WhatsApp, phone, email, address and hours at the top.
+  They appear on the booking page. Blank ones stay hidden. The booking form needs the WhatsApp number to work.
+  Doctors' details, including registration numbers, go in about.html.
 
-3. Remove the line "Draft list: the clinic will confirm..." once the treatment list is final.
+3. Pages: index (home), ayurveda, about, panchakarma, pranic-healing, conscious-living, treatments, services,
+  packages, book. Colours and layout for all of them are in site.css. The menu and footer repeat in every page,
+  so a menu change must be made in each file.
+  Package contents in packages.html are a first draft for the doctors to approve.
 
-4. Replace YOUR-DOMAIN in robots.txt and sitemap.xml. In index.html add, inside <head>:
-  <link rel="canonical" href="https://YOUR-DOMAIN/">
+4. Replace YOUR-DOMAIN in robots.txt and sitemap.xml. In each page add, inside <head>:
+  <link rel="canonical" href="https://YOUR-DOMAIN/PAGE-NAME.html"> (for index.html use https://YOUR-DOMAIN/)
   and make the og:image address a full one: https://YOUR-DOMAIN/images/logo.png
 
 5. After uploading: add the site to Google Search Console and submit the sitemap. Create or claim the
   Google Business Profile with the same name, address and phone as the website. Ask real patients for reviews.
   Also add the site to Bing Webmaster Tools, which some AI assistants draw on.
 
-6. llms.txt repeats the treatments and answers in plain text for AI tools. If the treatment list changes, update it too.
+6. llms.txt repeats the treatments and answers in plain text for AI tools. If treatments, services or packages change, update it too.
