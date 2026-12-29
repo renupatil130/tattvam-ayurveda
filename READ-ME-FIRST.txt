@@ -1,7 +1,8 @@
 TATTVAM WEBSITE
 
 1. Photos: put them in the "images" folder with these exact names. They appear automatically.
-  Until a treatment has a photo, its drawing from images/art is shown. The photo then covers the drawing.
+  Treatments currently show free stock photos loaded from Pexels and Unsplash, chosen in treatments.html.
+  Your own photo with the right name covers the stock photo. If a stock photo cannot load, a drawing from images/art shows instead.
   doctor-1.jpg  Dr. Vinushree M.K.S (already added)
   doctor-2.jpg  Dr. Akshay Kamble (portrait, about 800 x 1000)
   treatment-01.jpg  Vamana
